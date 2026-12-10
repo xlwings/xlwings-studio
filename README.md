@@ -1,16 +1,16 @@
-# xlwings Lite
+# xlwings Studio
 
 Ask questions and show off your work in the forum:
 
-https://github.com/xlwings/xlwings-lite/discussions
+https://github.com/xlwings/xlwings-studio/discussions
 
-Open your xlwings Lite issues here:
+Open your xlwings Studio issues here:
 
-https://github.com/xlwings/xlwings-lite/issues
+https://github.com/xlwings/xlwings-studio/issues
 
 Documentation:
 
-https://lite.xlwings.org
+https://studio.xlwings.org
 
 Add-in:
 
