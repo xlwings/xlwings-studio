@@ -1,4 +1,4 @@
-# xlwings Studio
+# xlwings Studio (formerly xlwings Lite)
 
 Ask questions and show off your work in the forum:
 
